@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Bar VIP</title>
+
+    <!-- CSS correto dentro do static/css -->
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+
+<body>
+<div class="sidebar">
+    <h2>Bar VIP</h2>
+    <ul>
+        <li class="active">Dashboard</li>
+        <li>Vendas</li>
+        <li>Estoque</li>
+        <li>Clientes VIP</li>
+        <li>Configurações</li>
+    </ul>
+</div>
+
+<div class="content">
+    <header>
+        <h1>Dashboard VIP</h1>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Faturamento Hoje</h3>
+            <p class="value neon">R$ 2.380,00</p>
+        </div>
+
+        <div class="card">
+            <h3>Clientes VIP</h3>
+            <p class="value neon">87</p>
+        </div>
+
+        <div class="card">
+            <h3>Bebida Mais Vendida</h3>
+            <p class="value neon">Gin Tônica</p>
+        </div>
+    </section>
+
+    <section class="chart-section">
+        <div class="chart-box">
+            <h2>Faturamento Mensal</h2>
+            <canvas id="faturamentoChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h2>Mesas Ocupadas</h2>
+            <canvas id="mesasChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h2>Vendas por Categoria</h2>
+            <canvas id="vendasChart"></canvas>
+        </div>
+    </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- JS correto dentro de static/js -->
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>
